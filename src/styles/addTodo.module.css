@@ -1,0 +1,63 @@
+.addTodocontainer {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    margin:  0 auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 50px;
+    
+}
+
+
+.addTodocontainer h1 {
+    color: #daae51;
+    text-align: center;
+    margin: 0;
+}
+
+.tareas {
+    display: flex;
+    padding: 20px auto;
+    margin-top: 30px;
+    gap: 20px;
+    flex-direction: column;
+    background-color: #c93e6c;
+    list-style: none;
+}
+
+.tarea {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding: 20px 20px;
+    background-color: #daae51;
+}
+
+.formcontainer {
+    display: flex;
+    flex-direction: row;
+    margin-top: 50px;
+    text-align: center;
+    align-content: center;
+    height: 50px;
+}
+
+.formcontainer form {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    width: max-content;
+}
+
+.formcontainer button {
+    background-color: #c93e6c;
+    width: 50px;
+    border-style: none;
+    cursor: pointer;
+}
+
+.tareasAgregadas{
+    display: flex;
+}

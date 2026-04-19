@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: content-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.layout {
+  display: flex;
+  width: 100%;
+  min-height: calc(100vh - 100px);
+  background-color: #b52a58;
+
+}
+
+main {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+}
