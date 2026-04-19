@@ -1,64 +1,9 @@
 {
   "tareas": [
     {
-      "id": "1",
-      "text": "Aprender React",
-      "completed": false
-    },
-    {
-      "id": "2",
-      "text": "Hacer tareas",
-      "completed": false
-    },
-    {
-      "id": "3",
-      "text": "Hacer el almuerzo",
-      "completed": false
-    },
-    {
       "text": "Modificar mi tarea",
       "completed": false,
-      "id": "140dr3LTw_A"
-    },
-    {
-      "text": "Modificar mi tarea2",
-      "completed": false,
-      "id": "4YgQU9t5v4g"
-    },
-    {
-      "text": "trgfdbvfd",
-      "completed": false,
-      "id": "KFSGf4SgwzU"
-    },
-    {
-      "text": "trgfdbvfd",
-      "completed": false,
-      "id": "E5BhdFFFaEM"
-    },
-    {
-      "text": "trhtrh",
-      "completed": false,
-      "id": "ZPlQjC-NCXs"
-    },
-    {
-      "text": "treytryhtr",
-      "completed": false,
-      "id": "y19aNZAJhSs"
-    },
-    {
-      "text": "cocinar",
-      "completed": false,
-      "id": "-00E-P99lmM"
-    },
-    {
-      "text": "entrenar",
-      "completed": false,
-      "id": "nWrjUFkiFBo"
-    },
-    {
-      "text": "Hacer postres",
-      "completed": false,
-      "id": "N7s3-y_UiR0"
+      "id": "u3KYCPe2Xx8"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

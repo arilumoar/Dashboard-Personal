@@ -53,9 +53,10 @@ export function AddTodo () {
                     </form>
                 </div>
 
-                <div className={styles.tareaSAgregada}>
+                <div className={styles.tareasAgregada}>
                     {tareas.map((t) => (
                         <div key={t.id} className={styles.tareaAgregada}>
+                            <h4>La tarea que agregaste es:</h4>
                             {t.text}
                         </div>
                     ))}
