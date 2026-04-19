@@ -9,7 +9,7 @@ export const EditTodo = ({tarea, onEditarTarea, onCancelar}) => {
         e.preventDefault();
 
         try {
-            const response = await fetch(`http://localhost:3000/tareas${tarea.id}`, {
+            const response = await fetch(`http://localhost:3000/tareas/${tarea.id}`, {
                 method: "PATCH",
                 headers: {
                     "Content-Type": "application/json"
@@ -23,7 +23,7 @@ export const EditTodo = ({tarea, onEditarTarea, onCancelar}) => {
             }
 
             const tareaActualizada = await response.json()
-            onEditarTarea(TareaActualizada)
+            onEditarTarea(tareaActualizada)
             onCancelar();
         } catch (error) {
             console.error(error)
@@ -31,8 +31,8 @@ export const EditTodo = ({tarea, onEditarTarea, onCancelar}) => {
     };
 
     return (
-        <form onSubmit={handleSubmit} >
-            <input type="text" value={textoEditado} className="styles.editForm" onChange={(e) => {
+        <form onSubmit={handleSubmit} className={styles.editFormContainer} >
+            <input type="text" value={textoEditado} className={styles.editForm} onChange={(e) => {
                 setTextoEditado(e.target.value)
             }} />
         

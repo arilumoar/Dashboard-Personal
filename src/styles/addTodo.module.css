@@ -96,3 +96,30 @@
     padding: 20px 30px;
     color: white;
 }
+
+
+.saveButton {
+    padding: 8px 10px ;
+    background-color: #c93e6c;
+    color: white;
+    border-style: none;
+    border-radius: 5px;
+}
+
+.cancelButton {
+    padding: 8px 10px ;
+    background-color: #c93e6c;
+    color: white;
+    border-style: none;
+    border-radius: 5px;
+}
+
+.editForm {
+    border-style: none;
+}
+
+.editFormContainer {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}

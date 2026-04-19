@@ -32,19 +32,19 @@ export function ModifyTodo (tarea) {
 
     const actualizarTarea = (tareaActualizada) => {
         setTareas((prevTareas) =>
-            prevTareas.map((nota) => {
+            prevTareas.map((tarea) => {
                 if (tarea.id === tareaActualizada.id) {
                     return tareaActualizada;
                 }
                 return tarea;
             })
         );
-        setTareaEditandoId(null);
+        setTareaEditantoId(null);
     };
 
     return (
         <div className={styles.addTodocontainer}>
-            <h1>ELIMINA TUS TAREAS AQUI</h1>
+            <h1>MODIFICA TUS TAREAS AQUI</h1>
         
             {tareas.length > 0 ? (
                 <ul className={styles.tareas}>

@@ -1,9 +1,14 @@
 {
   "tareas": [
     {
-      "text": "Modificar mi tarea",
+      "text": "Modificar mi tarea en 2 horas",
       "completed": false,
-      "id": "u3KYCPe2Xx8"
+      "id": "DL-8jHf2l2E"
+    },
+    {
+      "text": "cocinar",
+      "completed": false,
+      "id": "nyFT_TIMnOk"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
